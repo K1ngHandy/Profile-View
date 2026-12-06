@@ -31,7 +31,7 @@ header h1 {
     position: relative;
     z-index: 1;
     color: var(--text-light);
-    font-size: 2.7rem;
+    font-size: clamp(1.4em, 6vw, 2.7em);
     margin: 0;
     margin-left: 1.5rem;
     cursor: default;
@@ -52,26 +52,15 @@ body.dark-mode header h1:hover {
     filter: drop-shadow(0 0 8px var(--accent));
 }
 
-@media (max-width: 900px) {
-    .header {
-        width: 75vw;
-    }
-
-    header h1 {
-        text-align: center;
-    }
-}
-
 @media (max-width: 600px) {
     .header {
         width: 72vw;
     }
 
     header h1 {
-        font-size: clamp(1.4rem, 6vw, 2rem);
         line-height: 1.1;
         overflow: hidden;
-        margin-left: 3.6rem;
+        margin-left: 1.2em;
         text-align: center;
         text-overflow: ellipsis;
         white-space: nowrap;

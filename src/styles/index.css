@@ -58,10 +58,30 @@ body {
 }
 
 .grid-item:hover,
-#wcupa-icon:hover,
+#auto-icon:hover,
 #bloom-icon:hover,
-#auto-icon:hover {
+#music-icon:hover,
+#wcupa-icon:hover,
+#usmc-icon:hover {
   box-shadow: var(--shadow-hover);
+}
+
+body.dark-mode #auto-icon,
+body.dark-mode #bloom-icon,
+body.dark-mode #music-icon,
+body.dark-mode #wcupa-icon,
+body.dark-mode #usmc-icon {
+  background-color: var(--surface-muted);
+  box-shadow: -1px 1px 2px var(--primary);
+}
+
+body.dark-mode #auto-icon:hover,
+body.dark-mode #bloom-icon:hover,
+body.dark-mode #music-icon:hover,
+body.dark-mode #usmc-icon:hover,
+body.dark-mode #wcupa-icon:hover {
+  background-color: var(--accent);
+  box-shadow: var(--shadow-primary-hover);
 }
 
 code {

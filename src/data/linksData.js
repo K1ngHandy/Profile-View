@@ -8,21 +8,22 @@ import {
 	threadsIconBlack,
 	indeedIconBlue,
 	redditIcon,
+	usmcIcon,
 	youtubeIcon,
 	blueskyIconBlue,
 	wcupaIcon,
 	bloomIcon,
-	autoTrainingIcon, 
-} from '../assets/images';
+	autoTrainingIcon,
+} from "../assets/images";
 
 export const profile = {
-	id: 'profile',
-	username: 'K1ngHandy',
-	location: 'Downingtown, PA 🇺🇸',
+	id: "profile",
+	username: "K1ngHandy",
+	location: "Downingtown, PA 🇺🇸",
 	logo: logoLight,
 	banner: banner,
-	alt: 'K1ngHandy Logo',
-	bannerAlt: 'Flower of life banner with elemental lion coin',
+	alt: "K1ngHandy Logo",
+	bannerAlt: "Flower of life banner with elemental lion coin",
 };
 
 const username = profile.username;
@@ -36,13 +37,6 @@ const linksData = [
 		url: "https://www.youtube.com/watch?v=O2GVLF2Ygjs",
 	},
 	{
-		id: "youtube",
-		icon: youtubeIcon,
-		name: "YouTube",
-		alt: "YouTube",
-		url: `https://www.youtube.com/@${username}`,
-	},
-	{
 		id: "github",
 		icon: githubIconBlack,
 		name: "GitHub",
@@ -50,11 +44,18 @@ const linksData = [
 		url: `https://github.com/${username}`,
 	},
 	{
-		id: "whatsapp",
-		icon: whatsappIconGreen,
-		name: "WhatsApp",
-		alt: "WhatsApp",
-		url: `https://whatsapp.com/channel/0029Vb4QSVPKLaHhn8SfS33K`,
+		id: "youtube",
+		icon: youtubeIcon,
+		name: "YouTube",
+		alt: "YouTube",
+		url: `https://www.youtube.com/@${username}`,
+	},
+	{
+		id: "indeed",
+		icon: indeedIconBlue,
+		name: "Indeed",
+		alt: "Indeed",
+		url: "https://profile.indeed.com/p/stephenh-uaweqfx",
 	},
 	{
 		id: "bluesky",
@@ -78,11 +79,11 @@ const linksData = [
 		url: `https://instagram.com/${username}`,
 	},
 	{
-		id: "indeed",
-		icon: indeedIconBlue,
-		name: "Indeed",
-		alt: "Indeed",
-		url: "https://profile.indeed.com/p/stephenh-uaweqfx",
+		id: "threads",
+		icon: threadsIconBlack,
+		name: "Threads",
+		alt: "Threads",
+		url: `https://www.threads.net/@${username}`,
 	},
 	{
 		id: "reddit",
@@ -91,19 +92,19 @@ const linksData = [
 		alt: "Reddit",
 		url: `https://www.reddit.com/r/${username}/`,
 	},
-	// {
-	//  id: 'discord',
-	// 	icon: discordIconBlue,
-	// 	name: 'Discord',
-	// 	alt: 'Discord',
-	// 	url: `https://discord.com/channels/1140423533625888889/1140423534372470806`,
-	// },
 	{
-		id: "threads",
-		icon: threadsIconBlack,
-		name: "Threads",
-		alt: "Threads",
-		url: `https://www.threads.net/@${username}`,
+		id: "usmc",
+		icon: usmcIcon,
+		name: "USMC",
+		alt: "USMC Eagle, Globe, & Anchor",
+		url: "https://www.marines.com/",
+	},
+	{
+		id: "whatsapp",
+		icon: whatsappIconGreen,
+		name: "WhatsApp",
+		alt: "WhatsApp",
+		url: `https://whatsapp.com/channel/0029Vb4QSVPKLaHhn8SfS33K`,
 	},
 	{
 		id: "wcupa",

@@ -1,9 +1,10 @@
 import React from "react";
 import GridItem from "./GridItem.js";
+import Divider from "./Divider.js"
 import "../styles/Profile.css";
 
 function Profile(props) {
-	const { wcupa, bloom, auto, leftGridItems, rightGridItems } = props;
+	const { auto, bloom, usmc, wcupa, leftGridItems, rightGridItems } = props;
 
 	return (
 		<div className="profile">
@@ -26,11 +27,15 @@ function Profile(props) {
 					</p>
 					<h3>Advanced Automotive Training</h3>
 					<p>
-						Professional Automotive Technician training with hands-on expertise in diagnostics, repair, and maintenance of various vehicle systems. Skilled in using advanced diagnostic tools and equipment to identify and resolve complex automotive issues.
+						Professional Automotive Technician training with
+						hands-on expertise in diagnostics, repair, and
+						maintenance of various vehicle systems. Skilled in using
+						advanced diagnostic tools and equipment to identify and
+						resolve complex automotive issues.
 					</p>
 				</section>
 				<section className="education">
-					<h3>Education:</h3>
+					<h3>Schools:</h3>
 					<section className="schools">
 						<a
 							className="school icon"
@@ -69,6 +74,25 @@ function Profile(props) {
 							/>
 						</a>
 					</section>
+				</section>
+				<Divider />
+				<section className="military-vet">
+					<a
+						className="usmc award"
+						href={usmc?.url}
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						<img
+							src={usmc?.icon}
+							id="usmc-icon"
+							alt={usmc?.alt}
+						/>
+					</a>
+					<div className="military-vet-text">
+						<h3>Military Veteran</h3>
+						<p>USMC Reserves, E5 Sergeant</p>
+					</div>
 				</section>
 			</section>
 			<aside className="right">

@@ -1,10 +1,7 @@
 .profile {
     display: flex;
-    padding: 1.5em 1.2em;
-    background-color: var(--accent-light);
     max-width: 90vw;
     border-radius: 33px;
-    box-shadow: var(--shadow-surface);
     box-sizing: border-box;
 
     h3 {
@@ -15,7 +12,11 @@
 }
 
 .profile-section {
-    margin: auto 1em;
+    padding: 1.5em 1.2em;
+    background-color: var(--accent-light);
+    border-radius: inherit;
+    box-shadow: var(--shadow-surface);
+    margin: 0.3em 1em;
     text-align: left;
 }
 
@@ -37,6 +38,10 @@
 aside {
     display: flex;
     flex-direction: column;
+    padding: 1.5em 1.2em;
+    background-color: var(--accent-light);
+    border-radius: inherit;
+    box-shadow: var(--shadow-surface);
     flex-basis: 15%;
     gap: 0.6em;
     align-items: center;
@@ -60,9 +65,9 @@ aside.right {
     padding: 0;
 }
 
-#wcupa-icon {
+#auto-icon {
     height: 80px;
-    width: 120px;
+    border: 1px solid var(--neutral-dark);
 }
 
 #bloom-icon {
@@ -73,19 +78,36 @@ aside.right {
     border-radius: 12px;
 }
 
-#auto-icon {
+#wcupa-icon {
     height: 80px;
+    width: 120px;
+}
+
+#usmc-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
     border: 1px solid var(--neutral-dark);
+    object-fit: cover;
 }
 
-body.dark-mode #bloom-icon #wcupa-icon #auto-icon {
-    background-color: var(--surface-muted);
-    box-shadow: -1px 1px 2px var(--primary);
+.military-vet {
+    display: flex;
+    align-items: center;
+    margin: 1em;
+    gap: 0.3em;
 }
 
-body.dark-mode #bloom-icon:hover #wcupa-icon:hover #auto-icon:hover {
-    background-color: var(--accent);
-    box-shadow: var(--shadow-primary-hover);
+.military-vet>a {
+    flex: 0 0 80px;
+}
+
+.military-vet-text {
+    min-width: 0;
+}
+
+.military-vet-text h3 {
+    text-indent: 0;
 }
 
 @media (max-width: 900px) {
