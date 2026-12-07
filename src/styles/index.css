@@ -29,13 +29,11 @@
   --shadow-primary-hover: -3px 3px 6px var(--primary);
 }
 
-html,
-body,
-#root {
-  height: 100%;
-  width: 100%;
+/* reset */
+* {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 body {

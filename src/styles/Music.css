@@ -1,3 +1,12 @@
+.music {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 240px;
+    margin: 12px auto;
+    text-align: center;
+}
+
 .button {
     display: flex;
     align-items: center;
@@ -20,6 +29,7 @@
     cursor: pointer;
     text-align: left;
 }
+
 .button.active {
     color: var(--neutral-darker);
     background-color: var(--surface-muted);
@@ -44,6 +54,7 @@ body.dark-mode .button {
     border-bottom: solid 1px var(--gray-light-slate);
     border-left: solid 1px var(--gray-light-slate);
 }
+
 body.dark-mode .button:hover {
     color: var(--white);
     background-color: var(--accent-dark);
@@ -61,6 +72,7 @@ body.dark-mode .button:hover {
     margin: 0 5px;
     object-fit: cover;
 }
+
 .button:hover .music-icon {
     transform: scale(1.08);
     filter: drop-shadow(0 0 8px var(--accent-light));
@@ -99,6 +111,7 @@ body.dark-mode .button:hover {
     font-size: 18px;
     color: var(--neutral-dark);
 }
+
 .music-preview p {
     margin: 8px 0 0;
     font-size: 15px;
@@ -109,9 +122,11 @@ body.dark-mode .button:hover {
     0% {
         transform: scaleX(1);
     }
+
     50% {
         transform: scaleX(-1);
     }
+
     100% {
         transform: scaleX(1);
     }

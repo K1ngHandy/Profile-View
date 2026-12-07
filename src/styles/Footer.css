@@ -1,9 +1,8 @@
 .footer {
     background-color: var(--primary);
-    padding: 0.1em;
+    padding: 0.3em;
     position: fixed;
     bottom: 0;
-    width: 42vw;
     height: auto;
     border-radius: 33px;
     transition: transform 0.3s ease-in-out;
