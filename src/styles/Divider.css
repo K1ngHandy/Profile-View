@@ -1,9 +1,9 @@
 .divider {
     border: solid 0.12rem var(--accent-light);
     background-color: var(--primary);
-    border-radius: 48px;
+    border-radius: 24px;
     height: 2px;
     margin: 0.9em 0;
-    width: 57vw;
+    width: 93%;
     box-shadow: var(--shadow-surface);
 }
