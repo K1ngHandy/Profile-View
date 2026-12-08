@@ -31,8 +31,7 @@ A modern, responsive personal profile dashboard built with React. Display your s
 src/
 ├── components/
 │   ├── Header.js       # App header with profile info
-│   ├── Main.js         # Main content wrapper
-│   ├── Profile.js      # Profile display component
+│   ├── Main.js         # Main profile content
 │   ├── Music.js        # Featured music link
 │   ├── GridItem.js     # Individual social link items
 │   └── Footer.js       # Footer with coder info
