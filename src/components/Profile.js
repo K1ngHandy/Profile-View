@@ -85,22 +85,25 @@ function Profile(props) {
 				<Divider />
 				<section id="service">
 					<h2>Service</h2>
-					<a
-						className="usmc award"
-						href={usmc?.url}
-						target="_blank"
-						rel="noopener noreferrer"
-					>
-						<img
-							src={usmc?.icon}
-							id="usmc-icon"
-							alt={usmc?.alt}
-						/>
-					</a>
-					<div className="military-vet-text">
-						<h3>Military Veteran</h3>
-						<p>USMC Reserves, E5 Sergeant</p>
-					</div>
+					<section>
+						<a
+							className="usmc award"
+							href={usmc?.url}
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							<img
+								src={usmc?.icon}
+								id="usmc-icon"
+								alt={usmc?.alt}
+							/>
+						</a>
+						<div className="military-vet-text">
+							<h3>Military Veteran</h3>
+							<p>USMC Reserves</p>
+							<p>E5 Sergeant</p>
+						</div>
+					</section>
 				</section>
 				<Divider />
 				<section id="music">
@@ -118,7 +121,7 @@ function Profile(props) {
 					/>
 				</section>
 			</section>
-			<aside>
+			<aside id="social">
 				{gridItems.map((item, idx) => (
 					<GridItem
 						key={idx}

@@ -16,6 +16,9 @@ function Nav() {
 				<li>
 					<a href="#music">Music</a>
 				</li>
+				<li>
+					<a href="#social">Social</a>
+				</li>
 			</ul>
 		</nav>
 	);

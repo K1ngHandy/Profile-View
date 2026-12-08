@@ -16,18 +16,21 @@
     }
 }
 
-body.dark-mode .grid-item {
-    background-color: var(--surface-muted);
+body.dark-mode {
+    & .grid-item {
+        background-color: var(--accent-light);
+    }
+
+    & .grid-item:hover {
+        background-color: var(--accent);
+    }
 }
 
-body.dark-mode .grid-item:hover {
-    background-color: var(--accent);
-}
 
 .grid-item:hover,
 .grid-item:active {
     transform: scale(1.2);
-    background-color: var(--surface-muted);
+    background-color: var(--accent-light);
     box-shadow: 0 0 12px var(--shadow-medium);
 }
 

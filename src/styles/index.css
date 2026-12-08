@@ -49,6 +49,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
+  /* dark mode */
   & .dark-mode {
     background-color: var(--gray);
 
@@ -71,6 +72,7 @@ body {
     }
   }
 
+  /* light mode */
   & .light-mode {
     background-color: var(--surface-muted);
 

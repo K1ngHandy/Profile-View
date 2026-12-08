@@ -96,6 +96,7 @@ function Music({
 
 	return (
 		<div>
+			<h2>Music</h2>
 			<button
 				id={id}
 				type="button"
