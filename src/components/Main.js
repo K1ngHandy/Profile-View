@@ -3,13 +3,11 @@ import PropTypes from "prop-types";
 import GridItem from "./GridItem.js";
 import Music from "./Music.js";
 import Divider from "./Divider.js";
+import openExternalUrl from "../utils/openExternalUrl.js";
 import "../styles/Main.css";
 
-function Main({ profile, linksData, active, setActive }) {
-	const handleMouseOver = (id) => setActive(id);
-	const handleMouseOut = () => setActive(null);
-	const handleClick = (url) =>
-		window.open(url, "_blank", "noopener,noreferrer");
+function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
+	const handleClick = openExternalUrl;
 
 	const autoLink = linksData.find((link) => link.id === "auto");
 	const bloomLink = linksData.find((link) => link.id === "bloom");
@@ -21,8 +19,8 @@ function Main({ profile, linksData, active, setActive }) {
 		id: `button-${idx + 4}`,
 		active: active === `button-${idx + 4}`,
 		onClick: () => handleClick(link.url),
-		onMouseOver: () => handleMouseOver(`button-${idx + 4}`),
-		onMouseOut: handleMouseOut,
+		onMouseOver: () => onMouseOver(`button-${idx + 4}`),
+		onMouseOut,
 		title: link.name,
 		icon: link.icon,
 		name: link.name,
@@ -118,8 +116,8 @@ function Main({ profile, linksData, active, setActive }) {
 				<section id="music">
 					<Music
 						id={profile.id}
-						onMouseOver={handleMouseOver}
-						onMouseOut={handleMouseOut}
+						onMouseOver={onMouseOver}
+						onMouseOut={onMouseOut}
 						onClick={handleClick}
 						active={active === "music"}
 						username={profile.username}
@@ -161,5 +159,6 @@ Main.propTypes = {
 		}),
 	).isRequired,
 	active: PropTypes.oneOfType([PropTypes.string, PropTypes.bool]),
-	setActive: PropTypes.func.isRequired,
+	onMouseOver: PropTypes.func.isRequired,
+	onMouseOut: PropTypes.func.isRequired,
 };

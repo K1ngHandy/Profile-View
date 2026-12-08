@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import App from './App';
 
 // Gravatar API test data and Axios mock retained for reference while the
@@ -44,6 +44,46 @@ describe('App component', () => {
 		render(<App />);
 
 		expect(screen.getAllByRole('button')[0]).toBeInTheDocument();
+	});
+
+	test('shares scroll state between the footer and scroll-to-top button', () => {
+		Object.defineProperty(window, 'scrollY', {
+			configurable: true,
+			writable: true,
+			value: 0,
+		});
+		const addEventListener = jest.spyOn(window, 'addEventListener');
+
+		render(<App />);
+		expect(
+			addEventListener.mock.calls.filter(
+				([eventName]) => eventName === 'scroll',
+			),
+		).toHaveLength(1);
+		addEventListener.mockRestore();
+
+		const footer = screen.getByRole('contentinfo');
+		expect(
+			screen.queryByRole('button', { name: 'Scroll to top' }),
+		).not.toBeInTheDocument();
+
+		window.scrollY = 150;
+		fireEvent.scroll(window);
+
+		expect(footer).toHaveClass('visible');
+		expect(
+			screen.getByRole('button', { name: 'Scroll to top' }),
+		).toBeInTheDocument();
+
+		window.scrollY = 120;
+		fireEvent.scroll(window);
+		expect(footer).toHaveClass('hidden');
+
+		window.scrollY = 0;
+		fireEvent.scroll(window);
+		expect(
+			screen.queryByRole('button', { name: 'Scroll to top' }),
+		).not.toBeInTheDocument();
 	});
 
 	// These tests belonged to the disabled Gravatar request and are retained

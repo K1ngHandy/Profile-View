@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import Header from "./components/Header.js";
 import Nav from "./components/Nav.js";
@@ -7,6 +7,7 @@ import Footer from "./components/Footer.js";
 import ScrollToTop from "./components/ScrollToTop.js";
 import { ThemeProvider } from "./context/ThemeContext.js";
 import linksData, { profile } from "./data/linksData.js";
+import useScrollPosition from "./hooks/useScrollPosition.js";
 import "./styles/App.css";
 
 function App() {
@@ -14,29 +15,19 @@ function App() {
 	const handleMouseOver = (id) => setActive(id);
 	const handleMouseOut = () => setActive(null);
 
-	// Footer visibility
 	const [footerVisible, setFooterVisible] = useState(false);
-	const [lastScrollY, setLastScrollY] = useState(0);
+	const scrollY = useScrollPosition();
+	const previousScrollY = useRef(scrollY);
 
 	useEffect(() => {
-		const scrollThreshold = window.scrollY;
-		const handleScroll = () => {
-			const currentScrollY = window.scrollY;
+		if (scrollY <= 5) {
+			setFooterVisible(false);
+		} else if (scrollY !== previousScrollY.current) {
+			setFooterVisible(scrollY > previousScrollY.current);
+		}
 
-			if (currentScrollY <= 5) {
-				setFooterVisible(false);
-			} else if (
-				Math.abs(currentScrollY - lastScrollY) > scrollThreshold
-			) {
-				setFooterVisible(currentScrollY > lastScrollY);
-			}
-
-			setLastScrollY(currentScrollY);
-		};
-
-		window.addEventListener("scroll", handleScroll, { passive: true });
-		return () => window.removeEventListener("scroll", handleScroll);
-	}, [lastScrollY]);
+		previousScrollY.current = scrollY;
+	}, [scrollY]);
 
 	return (
 		<ThemeProvider>
@@ -52,7 +43,8 @@ function App() {
 					profile={profile}
 					linksData={linksData}
 					active={active}
-					setActive={setActive}
+					onMouseOver={handleMouseOver}
+					onMouseOut={handleMouseOut}
 				/>
 				<Footer
 					onMouseOver={handleMouseOver}
@@ -61,7 +53,7 @@ function App() {
 					visible={footerVisible}
 				/>
 				<SpeedInsights />
-				<ScrollToTop />
+				<ScrollToTop visible={scrollY > 100} />
 			</div>
 		</ThemeProvider>
 	);

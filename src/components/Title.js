@@ -1,16 +1,16 @@
 import React from 'react';
 import PropTypes from 'prop-types';
+import openExternalUrl from '../utils/openExternalUrl.js';
 import '../styles/Title.css';
 
 function Title({ id, location }) {
-	const handleLocationClick = () =>
-		window.open(
+	const handleLocationClick = () => {
+		openExternalUrl(
 			`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
 				location,
 			)}`,
-			'_blank',
-			'noopener,noreferrer',
 		);
+	};
 
 	return (
 		<div className="title">

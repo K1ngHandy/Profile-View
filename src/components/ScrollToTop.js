@@ -1,18 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
+import PropTypes from 'prop-types';
 import '../styles/ScrollToTop.css';
 
-function ScrollToTop() {
-	const [visible, setVisible] = useState(false);
-
-	useEffect(() => {
-		const handleScroll = () => {
-			setVisible(window.scrollY > 100);
-		};
-
-		window.addEventListener('scroll', handleScroll, { passive: true });
-		return () => window.removeEventListener('scroll', handleScroll);
-	}, []);
-
+function ScrollToTop({ visible }) {
 	const scrollToTop = () => {
 		window.scrollTo({ top: 0, behavior: 'smooth' });
 	};
@@ -29,5 +19,9 @@ function ScrollToTop() {
 		</button>
 	);
 }
+
+ScrollToTop.propTypes = {
+	visible: PropTypes.bool.isRequired,
+};
 
 export default ScrollToTop;
