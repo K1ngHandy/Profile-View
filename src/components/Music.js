@@ -95,7 +95,7 @@ function Music({
 	};
 
 	return (
-		<div className="music">
+		<div>
 			<button
 				id={id}
 				type="button"
@@ -110,7 +110,7 @@ function Music({
 				aria-label={name ? `Play ${name}` : "Play music"}
 			>
 				<img
-					className="music-icon"
+					id="music-icon"
 					src={icon}
 					alt={alt || "Music icon"}
 				/>

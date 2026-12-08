@@ -3,12 +3,17 @@
     justify-content: center;
     align-items: center;
     border-radius: 33%;
-    width: 78px;
-    height: 78px;
+    width: 4.8em;
+    height: 4.8em;
     position: relative;
     background-color: var(--surface);
     cursor: pointer;
     transition: all 0.3s ease;
+
+    & .icons {
+        width: 39px;
+        height: 39px;
+    }
 }
 
 body.dark-mode .grid-item {
@@ -19,19 +24,11 @@ body.dark-mode .grid-item:hover {
     background-color: var(--accent);
 }
 
-.grid-item:hover {
+.grid-item:hover,
+.grid-item:active {
     transform: scale(1.2);
     background-color: var(--surface-muted);
-}
-
-.grid-item.active {
-    transform: scale(1.2);
     box-shadow: 0 0 12px var(--shadow-medium);
-}
-
-.grid-item .icons {
-    width: 39px;
-    height: 39px;
 }
 
 .grid-item .active-text {
@@ -62,15 +59,6 @@ body.dark-mode .grid-item:hover {
 }
 
 @media (max-width: 600px) {
-    .grid-item {
-        width: 58px;
-        height: 58px;
-    }
-
-    .grid-item .icons {
-        width: 29px;
-        height: 29px;
-    }
 
     .grid-item.active .active-text,
     .grid-item:hover .active-text {

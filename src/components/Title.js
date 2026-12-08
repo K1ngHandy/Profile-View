@@ -14,7 +14,7 @@ function Title({ id, location }) {
 
 	return (
 		<div className="title">
-			<h2>Steve Handy</h2>
+			{/* <h2>Steve Handy</h2> */}
 			<button
 				type="button"
 				className="location"

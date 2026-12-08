@@ -1,19 +1,21 @@
+import "../styles/Nav.css";
+
 function Nav() {
 	return (
 		<nav className="navbar">
 			<ul className="menu">
 				<li>
-					<a href="">Education</a>
+					<a href="#education">Education</a>
 				</li>
 				<li>
-					<a href="">Service</a>
+					<a href="#schools">Schools</a>
 				</li>
 				<li>
-					<a href="">Music</a>
+					<a href="#service">Service</a>
 				</li>
-				<li></li>
-				<li></li>
-				<li></li>
+				<li>
+					<a href="#music">Music</a>
+				</li>
 			</ul>
 		</nav>
 	);

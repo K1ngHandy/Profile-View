@@ -1,26 +1,15 @@
 main {
-    flex: 1;
+    background-color: var(--accent-light);
+    border-radius: 33px;
+    /* flex: 1; */
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     position: relative;
-    width: 75vw;
     box-sizing: border-box;
 }
 
 .spacer {
     height: 15vh;
-}
-
-@media (max-width: 900px) {
-    main {
-        width: 93vw;
-    }
-}
-
-@media (max-width: 600px) {
-    main {
-        width: 87vw;
-    }
 }

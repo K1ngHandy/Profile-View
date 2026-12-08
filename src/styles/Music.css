@@ -1,43 +1,40 @@
-.music {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-width: 240px;
-    margin: 12px auto;
-    text-align: center;
-}
-
 .button {
     display: flex;
     align-items: center;
-    justify-content: flex-start;
-    background-color: var(--accent-light);
     margin: 15px auto;
     padding: 6px 12px 6px 10px;
-    height: 30px;
-    gap: 12px;
-    font-size: 0.72rem;
+    height: 3em;
     box-shadow: -1px 1px 2px var(--neutral-black);
-    border-radius: 45px;
-    border: none;
+    border-radius: 24px;
     appearance: none;
     -webkit-appearance: none;
-    color: inherit;
-    font-family: inherit;
-    font-weight: inherit;
-    font-style: inherit;
     cursor: pointer;
-    text-align: left;
+
+    & h3 {
+        color: var(--accent-dark);
+        font-weight: bold;
+        font-size: 2em;
+        margin: 0;
+        display: inline-block;
+    }
 }
 
-.button.active {
-    color: var(--neutral-darker);
-    background-color: var(--surface-muted);
+.button:active,
+.button:hover {
+    color: var(--accent);
+    background-color: var(--accent-light);
     border-top: solid 1px var(--accent-light);
     border-right: solid 1px var(--accent-light);
     border-bottom: solid 2px var(--accent-light);
     border-left: solid 2px var(--accent-light);
     box-shadow: -3px 3px 6px var(--primary);
+
+    & #music-icon {
+        transform: scale(1.08);
+        filter: drop-shadow(0 0 8px var(--accent-light));
+        animation: horizontalFlip 0.6s;
+        animation-iteration-count: 0.5;
+    }
 }
 
 .button:focus-visible {
@@ -56,8 +53,8 @@ body.dark-mode .button {
 }
 
 body.dark-mode .button:hover {
-    color: var(--white);
-    background-color: var(--accent-dark);
+    color: var(--primary-dark);
+    background-color: var(--accent);
     box-shadow: -3px 3px 3px var(--neutral-dark);
     border-top: solid 1px var(--neutral-dark);
     border-right: solid 1px var(--neutral-dark);
@@ -65,7 +62,7 @@ body.dark-mode .button:hover {
     border-left: solid 2px var(--neutral-dark);
 }
 
-.music-icon {
+#music-icon {
     vertical-align: middle;
     height: 75px;
     padding: 15px 0;
@@ -73,18 +70,6 @@ body.dark-mode .button:hover {
     object-fit: cover;
 }
 
-.button:hover .music-icon {
-    transform: scale(1.08);
-    filter: drop-shadow(0 0 8px var(--accent-light));
-    animation: horizontalFlip 0.6s;
-    animation-iteration-count: 0.5;
-}
-
-.button h3 {
-    font-size: 2em;
-    margin: 0;
-    display: inline-block;
-}
 
 .music-preview {
     position: fixed;
@@ -129,5 +114,13 @@ body.dark-mode .button:hover {
 
     100% {
         transform: scaleX(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .button:hover #music-icon,
+    .button:active #music-icon {
+        animation: none;
     }
 }

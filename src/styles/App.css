@@ -4,17 +4,22 @@ body {
   width: 100%;
 }
 
-body {
-  color: var(--primary);
-  margin: 1em auto;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: center;
-  width: 99%;
-  line-height: 1.5;
-  border-radius: 33px;
-  transition: background-color 0.3s ease, color 0.3s ease;
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  padding: 0.3em 0;
+}
+
+h1 {
+  font-size: 180%;
 }
 
 .app {
@@ -22,20 +27,6 @@ body {
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
-  width: 96vw;
-  height: 99vh;
-}
-
-.app.footer-visible {
-  padding: 0 12vh;
-}
-
-body.dark-mode {
-  background-color: var(--gray);
-}
-
-body.light-mode {
-  background-color: var(--surface-muted);
 }
 
 .error {

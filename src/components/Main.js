@@ -1,9 +1,6 @@
 import React from "react";
 import PropTypes from "prop-types";
 import Profile from "./Profile.js";
-// import Divider from "./Divider.js";
-import Music from "./Music.js";
-import Title from "./Title.js";
 import "../styles/Main.css";
 
 function Main({ profile, linksData, active, setActive }) {
@@ -18,19 +15,7 @@ function Main({ profile, linksData, active, setActive }) {
 	const usmcLink = linksData.find((link) => link.id === "usmc");
 	const wcupaLink = linksData.find((link) => link.id === "wcupa");
 
-	const leftGridItems = linksData.slice(1, 5).map((link, idx) => ({
-		id: `button-${idx}`,
-		active: active === `button-${idx}`,
-		onClick: () => handleClick(link.url),
-		onMouseOver: () => handleMouseOver(`button-${idx}`),
-		onMouseOut: handleMouseOut,
-		title: link.name,
-		icon: link.icon,
-		name: link.name,
-		alt: link.alt,
-	}));
-
-	const rightGridItems = linksData.slice(5, 9).map((link, idx) => ({
+	const gridItems = linksData.slice(1, 9).map((link, idx) => ({
 		id: `button-${idx + 4}`,
 		active: active === `button-${idx + 4}`,
 		onClick: () => handleClick(link.url),
@@ -44,11 +29,6 @@ function Main({ profile, linksData, active, setActive }) {
 
 	return (
 		<main className="main">
-			<Title
-				id={profile.id}
-				location={profile.location}
-			/>
-			{/* <Divider /> */}
 			<Profile
 				id={profile.id}
 				onMouseOver={handleMouseOver}
@@ -61,22 +41,8 @@ function Main({ profile, linksData, active, setActive }) {
 				music={musicLink}
 				usmc={usmcLink}
 				wcupa={wcupaLink}
-				leftGridItems={leftGridItems}
-				rightGridItems={rightGridItems}
+				gridItems={gridItems}
 			/>
-			<Music
-				id={profile.id}
-				onMouseOver={() => handleMouseOver}
-				onMouseOut={handleMouseOut}
-				onClick={handleClick}
-				active={active === "music"}
-				username={profile.username}
-				icon={musicLink?.icon}
-				name={musicLink?.name}
-				alt={musicLink?.alt}
-				url={musicLink?.url}
-			/>
-			
 			<section className="spacer" />
 		</main>
 	);

@@ -1,6 +1,6 @@
-import React from 'react';
-import PropTypes from 'prop-types';
-import '../styles/Header.css';
+import React from "react";
+import PropTypes from "prop-types";
+import "../styles/Header.css";
 
 function Header({ profile, active }) {
 	const { username, banner, bannerAlt } = profile;
@@ -10,9 +10,10 @@ function Header({ profile, active }) {
 			<img
 				src={banner}
 				className="header-banner"
-				alt={bannerAlt || 'Header banner'}
+				alt={bannerAlt || "Header banner"}
 			/>
-			<h1 className={active === 'profile' ? 'active' : ''}>{username}</h1>
+			<h1 className={active === "profile" ? "active" : ""}>{username}</h1>
+			<h2>Steve Handy</h2>
 		</header>
 	);
 }

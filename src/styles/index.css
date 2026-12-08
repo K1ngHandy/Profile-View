@@ -40,12 +40,50 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
+  background-color: var(--accent-light);
+  font-size: calc(90% + 0.3vw);
+  line-height: 1.5;
+  width: 99vw;
+  height: 99vh;
+  margin: 0.9em 0;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
+
+  & .dark-mode {
+    background-color: var(--gray);
+
+    & #auto-icon,
+    #bloom-icon,
+    #music-icon,
+    #wcupa-icon,
+    #usmc-icon {
+      background-color: var(--surface-muted);
+      box-shadow: -1px 1px 2px var(--primary);
+    }
+
+    & #auto-icon:hover,
+    #bloom-icon:hover,
+    #music-icon:hover,
+    #usmc-icon:hover,
+    #wcupa-icon:hover {
+      background-color: var(--accent);
+      box-shadow: var(--shadow-primary-hover);
+    }
+  }
+
+  & .light-mode {
+    background-color: var(--surface-muted);
+
+    & #auto-icon:hover,
+    #bloom-icon:hover,
+    #music-icon:hover,
+    #wcupa-icon:hover,
+    #usmc-icon:hover {
+      box-shadow: var(--shadow-hover);
+    }
+  }
+
+
 }
 
 .date-display,
@@ -55,32 +93,7 @@ body {
   box-shadow: var(--shadow-tooltip);
 }
 
-.grid-item:hover,
-#auto-icon:hover,
-#bloom-icon:hover,
-#music-icon:hover,
-#wcupa-icon:hover,
-#usmc-icon:hover {
-  box-shadow: var(--shadow-hover);
-}
 
-body.dark-mode #auto-icon,
-body.dark-mode #bloom-icon,
-body.dark-mode #music-icon,
-body.dark-mode #wcupa-icon,
-body.dark-mode #usmc-icon {
-  background-color: var(--surface-muted);
-  box-shadow: -1px 1px 2px var(--primary);
-}
-
-body.dark-mode #auto-icon:hover,
-body.dark-mode #bloom-icon:hover,
-body.dark-mode #music-icon:hover,
-body.dark-mode #usmc-icon:hover,
-body.dark-mode #wcupa-icon:hover {
-  background-color: var(--accent);
-  box-shadow: var(--shadow-primary-hover);
-}
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;

@@ -1,23 +1,30 @@
 import React from "react";
 import GridItem from "./GridItem.js";
-import Divider from "./Divider.js"
+import Music from "./Music.js";
+import Divider from "./Divider.js";
 import "../styles/Profile.css";
 
 function Profile(props) {
-	const { auto, bloom, usmc, wcupa, leftGridItems, rightGridItems } = props;
+	const {
+		id,
+		username,
+		onMouseOver,
+		onMouseOut,
+		onClick,
+		active,
+		auto,
+		bloom,
+		music,
+		usmc,
+		wcupa,
+		gridItems,
+	} = props;
 
 	return (
 		<div className="profile">
-			<aside className="left">
-				{leftGridItems.map((item, idx) => (
-					<GridItem
-						key={idx}
-						{...item}
-					/>
-				))}
-			</aside>
-			<section className="profile-section">
-				<section className="intro">
+			<section>
+				<section id="education">
+					<h2>Education</h2>
 					<h3>Computer Science Major</h3>
 					<p>
 						Full Stack web and data science developer with a solid
@@ -34,9 +41,9 @@ function Profile(props) {
 						resolve complex automotive issues.
 					</p>
 				</section>
-				<section className="education">
-					<h3>Schools:</h3>
-					<section className="schools">
+				<section id="schools">
+					<h2>Schools</h2>
+					<section>
 						<a
 							className="school icon"
 							href="https://autotraining.edu/"
@@ -76,7 +83,8 @@ function Profile(props) {
 					</section>
 				</section>
 				<Divider />
-				<section className="military-vet">
+				<section id="service">
+					<h2>Service</h2>
 					<a
 						className="usmc award"
 						href={usmc?.url}
@@ -94,9 +102,24 @@ function Profile(props) {
 						<p>USMC Reserves, E5 Sergeant</p>
 					</div>
 				</section>
+				<Divider />
+				<section id="music">
+					<Music
+						id={id}
+						onMouseOver={onMouseOver}
+						onMouseOut={onMouseOut}
+						onClick={onClick}
+						active={active === "music"}
+						username={username}
+						icon={music?.icon}
+						name={music?.name}
+						alt={music?.alt}
+						url={music?.url}
+					/>
+				</section>
 			</section>
-			<aside className="right">
-				{rightGridItems.map((item, idx) => (
+			<aside>
+				{gridItems.map((item, idx) => (
 					<GridItem
 						key={idx}
 						{...item}
