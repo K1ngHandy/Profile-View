@@ -32,7 +32,6 @@ function App() {
 	return (
 		<ThemeProvider>
 			<div className={`app ${footerVisible ? "footer-visible" : ""}`}>
-				{/* data={data} // Gravatar profile data, retained for re-enablement. */}
 				<Header
 					profile={profile}
 					active={active}
