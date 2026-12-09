@@ -1,0 +1,31 @@
+.location {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    & button {
+        background-color: var(--surface);
+        padding: 3px 6px;
+        border-radius: 9px;
+        box-shadow: -1px 1px 1px var(--accent-light);
+    }
+
+    & button:hover,
+    button:focus {
+        filter: drop-shadow(0 0 8px var(--accent));
+    }
+}
+
+body.dark-mode {
+    & button {
+        background-color: var(--surface-muted);
+
+    }
+
+    & button:hover,
+    button:focus {
+        background-color: var(--surface);
+    }
+
+}

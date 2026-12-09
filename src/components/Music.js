@@ -95,11 +95,11 @@ function Music({
 	};
 
 	return (
-		<div>
+		<div className="music">
 			<button
 				id={id}
 				type="button"
-				className={`button ${active ? "active" : ""}`}
+				className={`${active ? "active" : ""}`}
 				onMouseEnter={handleMouseEnter}
 				onFocus={handleFocus}
 				onBlur={handleMouseLeave}

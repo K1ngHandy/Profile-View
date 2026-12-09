@@ -1,48 +1,58 @@
-.button {
+.music {
     display: flex;
+    flex-direction: row;
+    justify-content: center;
     align-items: center;
-    margin: 15px auto;
-    padding: 6px 12px 6px 10px;
-    height: 3.6em;
-    box-shadow: -1px 1px 2px var(--neutral-black);
-    border-radius: 24px;
-    appearance: none;
-    -webkit-appearance: none;
-    cursor: pointer;
 
-    & h3 {
-        font-size: 1.5em;
-        margin: 0;
-        display: inline-block;
+    & button {
+        display: flex;
+        align-items: center;
+        margin: 15px auto;
+        padding: 6px 12px 6px 10px;
+        height: 3.6em;
+        background-color: var(--surface);
+        box-shadow: -1px 1px 2px var(--neutral-black);
+        border-radius: 24px;
+        appearance: none;
+        -webkit-appearance: none;
+        cursor: pointer;
+
+
+        & h3 {
+            font-size: 1.5em;
+            margin: 0;
+            display: inline-block;
+        }
     }
-}
 
-.button:active,
-.button:hover {
-    background-color: var(--surface-muted);
-    border: solid 1px var(--accent-light);
-    filter: drop-shadow(0 0 8px var(--accent));
+    & button:focus,
+    button:hover {
+        background-color: var(--surface-muted);
+        border: solid 1px var(--accent-light);
+        filter: drop-shadow(0 0 8px var(--accent));
 
-    & #music-icon {
-        transform: scale(1.08);
-        animation: horizontalFlip 0.6s;
-        animation-iteration-count: 0.5;
+        & #music-icon {
+            transform: scale(1.08);
+            animation: horizontalFlip 0.6s;
+            animation-iteration-count: 0.5;
+        }
     }
-}
 
-.button:focus-visible {
-    outline: 2px solid var(--primary);
-    outline-offset: 2px;
+    button:focus-visible {
+        outline: 2px solid var(--primary);
+        outline-offset: 2px;
+    }
+
 }
 
 body.dark-mode {
-    & .button {
+    & button {
         background-color: var(--accent-light);
         box-shadow: -3px 3px 3px var(--primary);
     }
 
-    & .button:hover,
-    .button:focus {
+    & button:hover,
+    button:focus {
         background-color: var(--accent);
         box-shadow: -3px 3px 3px var(--neutral-dark);
         border: solid 2px var(--neutral-dark);
@@ -89,8 +99,8 @@ body.dark-mode {
 
 @media (prefers-reduced-motion: reduce) {
 
-    .button:hover #music-icon,
-    .button:active #music-icon {
+    button:hover #music-icon,
+    button:focus #music-icon {
         animation: none;
     }
 }

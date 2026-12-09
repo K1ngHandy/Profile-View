@@ -1,6 +1,6 @@
-.footer {
+footer {
     background-color: var(--primary);
-    margin: 0 0.3em;
+    /* margin: 0 0.3em; */
     padding: 0.6em;
     position: fixed;
     width: clamp(48vw, 93vw);
@@ -25,6 +25,7 @@
     }
 
     & a:hover,
+    a:focus,
     a:active {
         color: var(--text-muted);
         transform: scale(1.2);
@@ -32,11 +33,11 @@
     }
 }
 
-.footer.visible {
+footer.visible {
     transform: translateY(0);
 }
 
-.footer.hidden {
+footer.hidden {
     transform: translateY(100%);
 }
 
@@ -45,27 +46,34 @@
     position: relative;
     display: inline-block;
     z-index: 100;
-}
 
-.link .active-text {
-    visibility: hidden;
-    width: auto;
-    min-width: 81px;
-    background-color: var(--accent-light);
-    color: var(--primary);
-    font-weight: bold;
-    text-align: center;
-    border-radius: 18px;
-    padding: 0 0.3em;
-    position: absolute;
-    z-index: 101;
-    bottom: -3%;
-    left: 156%;
-    transform: translateX(-50%);
-    opacity: 0;
-    transition: opacity 0.3s;
-    white-space: nowrap;
-    font-size: 1.2em;
+    & .active-text {
+        visibility: hidden;
+        width: auto;
+        min-width: 81px;
+        background-color: var(--accent-light);
+        color: var(--primary);
+        font-weight: bold;
+        text-align: center;
+        border-radius: 18px;
+        padding: 0 0.3em;
+        position: absolute;
+        z-index: 101;
+        bottom: -3%;
+        left: 156%;
+        transform: translateX(-50%);
+        opacity: 0;
+        transition: opacity 0.3s;
+        white-space: nowrap;
+        font-size: 1.2em;
+    }
+
+    & img {
+        width: 1em;
+        height: 1em;
+        vertical-align: middle;
+        gap: 0.1em;
+    }
 }
 
 body.dark-mode .link .active-text {
@@ -77,11 +85,4 @@ body.dark-mode .link .active-text {
 .link.active .active-text {
     visibility: visible;
     opacity: 1;
-}
-
-.link .icons {
-    width: 1em;
-    height: 1em;
-    vertical-align: middle;
-    gap: 0.1em;
 }

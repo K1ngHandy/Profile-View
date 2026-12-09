@@ -1,29 +1,29 @@
-import React, { useContext } from 'react';
-import PropTypes from 'prop-types';
-import linksData from '../data/linksData';
-import { ThemeContext } from '../context/ThemeContext.js';
-import '../styles/Footer.css';
-import { githubIconWhite, githubIconBlack } from '../assets/images';
+import React, { useContext } from "react";
+import PropTypes from "prop-types";
+import linksData from "../data/linksData";
+import { ThemeContext } from "../context/ThemeContext.js";
+import "../styles/Footer.css";
+import { githubIconWhite, githubIconBlack } from "../assets/images";
 
 function Footer({ active, onMouseOver, onMouseOut, visible }) {
 	const { theme } = useContext(ThemeContext);
 
 	const githubPreviewIcon =
-		theme === 'dark' ? githubIconWhite : githubIconBlack;
+		theme === "dark" ? githubIconWhite : githubIconBlack;
 	const { url: githubUrl } =
-		linksData.find((link) => link.name === 'GitHub') || {};
+		linksData.find((link) => link.name === "GitHub") || {};
 
-	const footerId = 'footer-github-link';
+	const footerId = "footer-github-link";
 
 	return (
-		<footer className={`footer ${visible ? 'visible' : 'hidden'}`}>
+		<footer className={`footer ${visible ? "visible" : "hidden"}`}>
 			<p>
-				{'Coded by: '}
+				{"Coded by: "}
 				<a
-					href={githubUrl || '#'}
+					href={githubUrl || "#"}
 					target="_blank"
 					rel="noopener noreferrer"
-					className={`link ${active === footerId ? 'active' : ''}`}
+					className={`link ${active === footerId ? "active" : ""}`}
 					onMouseOver={() => onMouseOver(footerId)}
 					onMouseOut={onMouseOut}
 					onFocus={() => onMouseOver(footerId)}
@@ -35,8 +35,7 @@ function Footer({ active, onMouseOver, onMouseOut, visible }) {
 							<img
 								src={githubPreviewIcon}
 								alt="GitHub"
-								className="icons"
-							/>{' '}
+							/>{" "}
 							GitHub
 						</span>
 					)}

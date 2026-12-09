@@ -24,7 +24,22 @@
     transform: scale(1.15);
 }
 
+body.dark-mode {
+    & .scroll-to-top {
+        background-color: var(--primary);
+        color: var(--text-muted);
+        border: solid 1px var(--surface-muted);
+    }
+
+    & .scroll-to-top:hover,
+    .scroll-to-top:focus {
+        background-color: var(--primary-dark);
+        transform: scale(1.15);
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
+
     .scroll-to-top,
     .scroll-to-top:hover {
         transition: none;

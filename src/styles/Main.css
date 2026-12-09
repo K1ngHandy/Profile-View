@@ -4,7 +4,7 @@ main {
     justify-content: center;
     align-items: stretch;
     position: relative;
-    padding: 0 0.9em 3em 0.9em;
+    padding: 0 0.9em 3.3em 0.9em;
 
     & h3 {
         font-size: 1.2em;

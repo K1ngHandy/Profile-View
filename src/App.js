@@ -4,6 +4,7 @@ import Header from "./components/Header.js";
 import Nav from "./components/Nav.js";
 import Main from "./components/Main.js";
 import Footer from "./components/Footer.js";
+import Location from "./components/Location.js";
 import ScrollToTop from "./components/ScrollToTop.js";
 import { ThemeProvider } from "./context/ThemeContext.js";
 import linksData, { profile } from "./data/linksData.js";
@@ -38,6 +39,7 @@ function App() {
 					setActive={setActive}
 				/>
 				<Nav />
+				<Location location={profile.location} />
 				<Main
 					profile={profile}
 					linksData={linksData}

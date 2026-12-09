@@ -1,9 +1,9 @@
-import React from 'react';
-import PropTypes from 'prop-types';
-import openExternalUrl from '../utils/openExternalUrl.js';
-import '../styles/Title.css';
+import React from "react";
+import PropTypes from "prop-types";
+import openExternalUrl from "../utils/openExternalUrl.js";
+import "../styles/Location.css";
 
-function Title({ id, location }) {
+function Location({ id, location }) {
 	const handleLocationClick = () => {
 		openExternalUrl(
 			`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
@@ -13,13 +13,11 @@ function Title({ id, location }) {
 	};
 
 	return (
-		<div className="title">
-			{/* <h2>Steve Handy</h2> */}
+		<div className="location">
 			<button
 				type="button"
-				className="location"
 				id={id || undefined}
-				style={{ cursor: 'pointer' }}
+				style={{ cursor: "pointer" }}
 				onClick={handleLocationClick}
 			>
 				🧭 {location}
@@ -28,9 +26,9 @@ function Title({ id, location }) {
 	);
 }
 
-Title.propTypes = {
+Location.propTypes = {
 	id: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
 	location: PropTypes.string.isRequired,
 };
 
-export default Title;
+export default Location;

@@ -40,6 +40,7 @@
 .icon:hover .active-text {
     visibility: visible;
     opacity: 1;
+    filter: drop-shadow(0 0 8px var(--accent));
 }
 
 body.dark-mode {
