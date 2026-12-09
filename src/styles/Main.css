@@ -4,7 +4,6 @@ main {
     justify-content: center;
     align-items: stretch;
     position: relative;
-    box-sizing: border-box;
     padding: 0 0.9em 3em 0.9em;
 
     & h3 {
@@ -16,9 +15,9 @@ main {
         flex-basis: 75%;
         padding: 0 1.5em;
 
-        & h2 {
-            color: var(--accent-dark);
-            font-weight: bolder;
+        & img:hover,
+        img:focus {
+            filter: drop-shadow(0 0 8px var(--accent));
         }
 
         & #schools>section {
@@ -51,34 +50,31 @@ main {
         align-items: center;
         justify-content: space-evenly;
         grid-column: 3;
-
-        & button {
-            padding: 0;
-            border: 1px solid var(--neutral-dark);
-        }
     }
 }
 
-#auto-icon {
-    height: 80px;
-}
+.link-icon {
+    & #auto-icon {
+        height: 81px;
+    }
 
-#bloom-icon {
-    height: 34px;
-    width: 135px;
-    border-radius: 12px;
-}
+    & #bloom-icon {
+        height: 33px;
+        width: 135px;
+        border-radius: 12px;
+    }
 
-#wcupa-icon {
-    height: 80px;
-    width: 120px;
-}
+    & #wcupa-icon {
+        height: 81px;
+        width: 120px;
+    }
 
-#usmc-icon {
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
-    object-fit: cover;
+    & #usmc-icon {
+        height: 81px;
+        width: 81px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
 }
 
 #service>a {

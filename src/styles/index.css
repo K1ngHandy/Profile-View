@@ -52,50 +52,14 @@ body {
   /* dark mode */
   & .dark-mode {
     background-color: var(--gray);
-
-    & #auto-icon,
-    #bloom-icon,
-    #music-icon,
-    #wcupa-icon,
-    #usmc-icon {
-      background-color: var(--surface-muted);
-      box-shadow: -1px 1px 2px var(--primary);
-    }
-
-    & #auto-icon:hover,
-    #bloom-icon:hover,
-    #music-icon:hover,
-    #usmc-icon:hover,
-    #wcupa-icon:hover {
-      background-color: var(--accent);
-      box-shadow: var(--shadow-primary-hover);
-    }
   }
 
   /* light mode */
   & .light-mode {
     background-color: var(--surface-muted);
-
-    & #auto-icon:hover,
-    #bloom-icon:hover,
-    #music-icon:hover,
-    #wcupa-icon:hover,
-    #usmc-icon:hover {
-      box-shadow: var(--shadow-hover);
-    }
   }
 
-
 }
-
-.date-display,
-.link .active-text,
-.grid-item .active-text {
-  border: 1px solid var(--surface-muted);
-  box-shadow: var(--shadow-tooltip);
-}
-
-
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;

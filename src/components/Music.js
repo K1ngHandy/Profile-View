@@ -96,7 +96,6 @@ function Music({
 
 	return (
 		<div>
-			<h2>Music</h2>
 			<button
 				id={id}
 				type="button"
@@ -112,10 +111,11 @@ function Music({
 			>
 				<img
 					id="music-icon"
+					className="link-icon"
 					src={icon}
 					alt={alt || "Music icon"}
 				/>
-				<h3>🎶{name}</h3>
+				<h3>🎶 {name}</h3>
 			</button>
 
 			{showPreview && (

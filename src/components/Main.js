@@ -52,7 +52,7 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 					<h2>Schools</h2>
 					<section>
 						<a
-							className="school icon"
+							className="link-icon"
 							href="https://autotraining.edu/"
 							target="_blank"
 							rel="noopener noreferrer"
@@ -64,7 +64,7 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 							/>
 						</a>
 						<a
-							className="school icon"
+							className="link-icon"
 							href="https://www.bloomtech.com/"
 							target="_blank"
 							rel="noopener noreferrer"
@@ -76,7 +76,7 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 							/>
 						</a>
 						<a
-							className="school icon"
+							className="link-icon"
 							href={wcupaLink?.url}
 							target="_blank"
 							rel="noopener noreferrer"
@@ -94,7 +94,7 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 					<h2>Service</h2>
 					<section>
 						<a
-							className="usmc award"
+							className="link-icon"
 							href={usmcLink?.url}
 							target="_blank"
 							rel="noopener noreferrer"
@@ -114,6 +114,7 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 				</section>
 				<Divider />
 				<section id="music">
+					<h2>Music</h2>
 					<Music
 						id={profile.id}
 						onMouseOver={onMouseOver}
@@ -129,6 +130,7 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 				</section>
 			</section>
 			<aside id="social">
+				<h2>Social</h2>
 				{gridItems.map((item, idx) => (
 					<GridItem
 						key={idx}

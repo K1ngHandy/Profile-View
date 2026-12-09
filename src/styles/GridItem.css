@@ -1,4 +1,4 @@
-.grid-item {
+.icon {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -6,65 +6,71 @@
     width: 4.8em;
     height: 4.8em;
     position: relative;
-    background-color: var(--surface);
     cursor: pointer;
     transition: all 0.3s ease;
 
-    & .icons {
+    & .icon-img {
         width: 39px;
         height: 39px;
     }
-}
 
-body.dark-mode {
-    & .grid-item {
-        background-color: var(--accent-light);
+    & .active-text {
+        visibility: hidden;
+        width: auto;
+        min-width: 81px;
+        background-color: var(--primary-dark);
+        color: var(--text-muted);
+        font-weight: bold;
+        text-align: center;
+        border-radius: 12px;
+        padding: 6px 12px;
+        position: absolute;
+        z-index: 2;
+        bottom: 93%;
+        left: 48%;
+        transform: translateX(-50%);
+        opacity: 0;
+        transition: opacity 0.3s;
+        white-space: nowrap;
+        font-size: 1.2em;
     }
-
-    & .grid-item:hover {
-        background-color: var(--accent);
-    }
 }
 
-
-.grid-item:hover,
-.grid-item:active {
-    transform: scale(1.2);
-    background-color: var(--accent-light);
-    box-shadow: 0 0 12px var(--shadow-medium);
-}
-
-.grid-item .active-text {
-    visibility: hidden;
-    width: auto;
-    min-width: 81px;
-    background-color: var(--primary-dark);
-    color: var(--text-muted);
-    font-weight: bold;
-    text-align: center;
-    border-radius: 12px;
-    padding: 6px 12px;
-    position: absolute;
-    z-index: 2;
-    bottom: 93%;
-    left: 48%;
-    transform: translateX(-50%);
-    opacity: 0;
-    transition: opacity 0.3s;
-    white-space: nowrap;
-    font-size: 1.2em;
-}
-
-.grid-item.active .active-text,
-.grid-item:hover .active-text {
+.icon:active .active-text,
+.icon:hover .active-text {
     visibility: visible;
     opacity: 1;
 }
 
+body.dark-mode {
+    & .icon {
+        background-color: var(--accent-light);
+        box-shadow: -1px 1px 2px var(--primary);
+    }
+
+    & .icon:hover,
+    .icon:active {
+        background-color: var(--accent);
+        box-shadow: var(--shadow-primary-hover);
+    }
+}
+
+body.light-mode {
+    & .icon {
+        background-color: var(--surface);
+    }
+
+    & .icon:hover,
+    .icon:active {
+        background-color: var(--accent-light);
+        box-shadow: var(--accent-light);
+    }
+}
+
 @media (max-width: 600px) {
 
-    .grid-item.active .active-text,
-    .grid-item:hover .active-text {
+    .icon:active .active-text,
+    .icon:hover .active-text {
         visibility: hidden;
         opacity: 0;
     }

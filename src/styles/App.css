@@ -23,11 +23,15 @@ h1 {
 }
 
 h2 {
-  color: var(--accent);
+  color: var(--accent-dark);
 }
 
 h3 {
   color: var(--primary);
+}
+
+h4 {
+  color: var(--neutral-dark);
 }
 
 p {

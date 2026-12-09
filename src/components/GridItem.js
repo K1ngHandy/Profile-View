@@ -8,7 +8,7 @@ function GridItem(props) {
 	return (
 		<button
 			id={id}
-			className={`grid-item ${active ? 'active' : ''}`}
+			className={`icon ${active ? 'active' : ''}`}
 			onClick={onClick}
 			onMouseOver={onMouseOver}
 			onMouseOut={onMouseOut}
@@ -19,7 +19,7 @@ function GridItem(props) {
 			<img
 				src={icon}
 				alt={alt}
-				className="icons"
+				className="icon-img"
 			/>
 			<span className="active-text">{name}</span>
 		</button>
