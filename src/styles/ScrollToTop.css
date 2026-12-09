@@ -4,15 +4,15 @@
     right: 1.5rem;
     z-index: 200;
     background-color: var(--primary-dark);
-    color: var(--text-muted);
-    border: solid 1px var(--surface-muted);
+    color: var(--accent-muted);
+    border: var(--border-accent);
     border-radius: 50%;
     width: 3rem;
     height: 3rem;
     font-size: 1.8rem;
     line-height: 1;
     cursor: pointer;
-    box-shadow: -3px 3px 6px var(--shadow-heavy);
+    box-shadow: var(--shadow-control);
     transition: background-color 0.2s ease, transform 0.2s ease;
     display: flex;
     align-items: center;
@@ -27,8 +27,8 @@
 body.dark-mode {
     & .scroll-to-top {
         background-color: var(--primary);
-        color: var(--text-muted);
-        border: solid 1px var(--surface-muted);
+        color: var(--accent-muted);
+        border: var(--border-accent);
     }
 
     & .scroll-to-top:hover,

@@ -15,11 +15,6 @@ main {
         flex-basis: 75%;
         padding: 0 1.5em;
 
-        & img:hover,
-        img:focus {
-            filter: drop-shadow(0 0 8px var(--accent));
-        }
-
         & #schools>section {
             display: flex;
             flex-wrap: wrap;

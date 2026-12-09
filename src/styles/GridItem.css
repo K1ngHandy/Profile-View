@@ -19,7 +19,7 @@
         width: auto;
         min-width: 81px;
         background-color: var(--primary-dark);
-        color: var(--text-muted);
+        color: var(--accent-muted);
         font-weight: bold;
         text-align: center;
         border-radius: 12px;
@@ -40,19 +40,19 @@
 .icon:hover .active-text {
     visibility: visible;
     opacity: 1;
-    filter: drop-shadow(0 0 8px var(--accent));
+    filter: drop-shadow(var(--shadow-accent));
 }
 
 body.dark-mode {
     & .icon {
-        background-color: var(--accent-light);
-        box-shadow: -1px 1px 2px var(--primary);
+        background-color: var(--accent-muted);
+        box-shadow: var(--shadow-control);
     }
 
     & .icon:hover,
     .icon:active {
         background-color: var(--accent);
-        box-shadow: var(--shadow-primary-hover);
+        box-shadow: var(--shadow-control);
     }
 }
 
@@ -63,8 +63,8 @@ body.light-mode {
 
     & .icon:hover,
     .icon:active {
-        background-color: var(--accent-light);
-        box-shadow: var(--accent-light);
+        background-color: var(--accent-muted);
+        box-shadow: var(--shadow-control);
     }
 }
 

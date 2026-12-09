@@ -11,7 +11,7 @@
         padding: 6px 12px 6px 10px;
         height: 3.6em;
         background-color: var(--surface);
-        box-shadow: -1px 1px 2px var(--neutral-black);
+        box-shadow: var(--shadow-control);
         border-radius: 24px;
         appearance: none;
         -webkit-appearance: none;
@@ -28,8 +28,7 @@
     & button:focus,
     button:hover {
         background-color: var(--surface-muted);
-        border: solid 1px var(--accent-light);
-        filter: drop-shadow(0 0 8px var(--accent));
+        border: var(--border-accent);
 
         & #music-icon {
             transform: scale(1.08);
@@ -47,16 +46,15 @@
 
 body.dark-mode {
     & button {
-        background-color: var(--accent-light);
-        box-shadow: -3px 3px 3px var(--primary);
+        background-color: var(--accent-muted);
+        box-shadow: var(--shadow-control);
     }
 
     & button:hover,
     button:focus {
         background-color: var(--accent);
-        box-shadow: -3px 3px 3px var(--neutral-dark);
-        border: solid 2px var(--neutral-dark);
-        filter: drop-shadow(0 0 8px var(--accent));
+        box-shadow: var(--shadow-control);
+        border: var(--border-accent);
     }
 }
 
@@ -69,9 +67,9 @@ body.dark-mode {
 .music-preview {
     position: fixed;
     background-color: var(--surface);
-    border: 2px solid var(--primary-dark);
+    border: var(--border-accent);
     border-radius: 9px;
-    filter: drop-shadow(0 0 8px var(--accent));
+    filter: drop-shadow(var(--shadow-accent));
     width: 270px;
     z-index: 1000;
     pointer-events: none;

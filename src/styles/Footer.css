@@ -12,7 +12,7 @@ footer {
     z-index: 100;
 
     & p {
-        color: var(--text-muted);
+        color: var(--accent-muted);
         font-style: italic;
     }
 
@@ -20,14 +20,13 @@ footer {
         color: var(--accent);
         text-decoration: none;
         font-weight: bold;
-        box-shadow: var(--shadow-light);
         transition: all 0.3 ease;
     }
 
     & a:hover,
     a:focus,
     a:active {
-        color: var(--text-muted);
+        color: var(--accent-muted);
         transform: scale(1.2);
         text-decoration: underline;
     }
@@ -51,7 +50,7 @@ footer.hidden {
         visibility: hidden;
         width: auto;
         min-width: 81px;
-        background-color: var(--accent-light);
+        background-color: var(--accent-muted);
         color: var(--primary);
         font-weight: bold;
         text-align: center;

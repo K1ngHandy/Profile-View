@@ -6,12 +6,9 @@
     color: var(--neutral-dark);
     font-weight: bold;
     background-color: var(--surface-muted);
-    border-top: 1px solid var(--border);
-    border-right: 1px solid var(--border);
-    border-bottom: 2px solid var(--border);
-    border-left: 2px solid var(--border);
+    border: var(--border-accent);
     border-radius: 21px;
-    box-shadow: -3px 3px 6px var(--border);
+    box-shadow: var(--shadow-surface);
     position: relative;
     z-index: 10;
     cursor: pointer;
@@ -20,7 +17,7 @@
 .clock:hover {
     background-color: var(--gray-slate);
     color: var(--neutral-darker);
-    box-shadow: -2px 2px 3px var(--border);
+    box-shadow: var(--shadow-control);
 }
 
 .clock::after {
@@ -71,7 +68,7 @@ blink {
     visibility: hidden;
     width: auto;
     background-color: var(--primary-dark);
-    color: var(--text-muted);
+    color: var(--accent-muted);
     font-size: 0.9em;
     text-align: center;
     border-radius: 12px;

@@ -1,6 +1,5 @@
 .header {
     & h1 {
-        color: var(--text-light);
         font-size: clamp(1.4em, 1.8em, 2.7em);
         z-index: 1;
         margin: 0;
@@ -9,10 +8,6 @@
         text-align: left;
         flex: 0 1 auto;
         /* allow truncation in flex containers */
-    }
-
-    & h1:hover, h1:focus {
-        filter: drop-shadow(0 0 8px var(--accent));
     }
 
     & h2 {
@@ -45,11 +40,7 @@
 
 body.dark-mode {
     & header>h1 {
-        color: var(--text-muted);
-    }
-
-    & body.dark-mode header h1:hover {
-        filter: drop-shadow(0 0 8px var(--accent));
+        color: var(--accent-muted);
     }
 
 }

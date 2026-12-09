@@ -1,6 +1,6 @@
 .divider {
-    border: solid 0.12rem var(--accent-light);
-    background-color: var(--primary);
+    border: 0;
+    background-color: var(--accent-muted);
     border-radius: 24px;
     height: 2px;
     margin: 0.9em 0;
