@@ -17,18 +17,21 @@
         -webkit-appearance: none;
         cursor: pointer;
 
-
         & h3 {
             font-size: 1.5em;
             margin: 0;
             display: inline-block;
         }
+
+        & #music-icon {
+            vertical-align: middle;
+            height: 75px;
+            object-fit: cover;
+        }
     }
 
     & button:focus,
     button:hover {
-        background-color: var(--surface-muted);
-        border: var(--border-accent);
 
         & #music-icon {
             transform: scale(1.08);
@@ -44,25 +47,6 @@
 
 }
 
-body.dark-mode {
-    & button {
-        background-color: var(--accent-muted);
-        box-shadow: var(--shadow-control);
-    }
-
-    & button:hover,
-    button:focus {
-        background-color: var(--accent);
-        box-shadow: var(--shadow-control);
-        border: var(--border-accent);
-    }
-}
-
-#music-icon {
-    vertical-align: middle;
-    height: 75px;
-    object-fit: cover;
-}
 
 .music-preview {
     position: fixed;
