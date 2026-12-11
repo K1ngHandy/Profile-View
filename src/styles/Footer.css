@@ -1,6 +1,5 @@
 footer {
     background-color: var(--primary);
-    /* margin: 0 0.3em; */
     padding: 0.6em;
     position: fixed;
     width: clamp(48vw, 93vw);
@@ -28,7 +27,6 @@ footer {
     a:active {
         color: var(--accent-muted);
         transform: scale(1.2);
-        text-decoration: underline;
     }
 }
 
@@ -45,20 +43,20 @@ footer.hidden {
     position: relative;
     display: inline-block;
     z-index: 100;
+    visibility: visible;
 
     & .active-text {
-        visibility: hidden;
         width: auto;
         min-width: 81px;
         background-color: var(--accent-muted);
         color: var(--primary);
         font-weight: bold;
         text-align: center;
-        border-radius: 18px;
+        border-radius: 24px;
         padding: 0 0.3em;
         position: absolute;
         z-index: 101;
-        bottom: -3%;
+        bottom: 0.2em;
         left: 156%;
         transform: translateX(-50%);
         opacity: 0;
@@ -73,12 +71,6 @@ footer.hidden {
         vertical-align: middle;
         gap: 0.1em;
     }
-}
-
-body.dark-mode .link .active-text {
-    background-color: var(--accent);
-    color: var(--primary-dark);
-    border-color: var(--primary-dark);
 }
 
 .link.active .active-text {
