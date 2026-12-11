@@ -21,7 +21,8 @@ A modern, responsive personal profile dashboard built with React. Display your s
 - **Frontend**: React 19.0.0
 - **HTTP Client**: Axios
 - **Analytics**: Vercel Analytics & Speed Insights
-- **Testing**: Jest, React Testing Library
+- **Build tooling**: Vite
+- **Testing**: Vitest, React Testing Library
 - **Styling**: CSS3 with custom properties
 - **Deployment**: Vercel
 
@@ -70,14 +71,15 @@ src/
    ```
 
 5. **Open in browser**
-   Navigate to `http://localhost:3000`
+   Navigate to the local URL printed by Vite (usually `http://localhost:5173`)
 
 ## 🚀 Available Scripts
 
-- `npm start` - Runs the development server
-- `npm build` - Creates production build
-- `npm test` - Runs the test suite
-- `npm run eject` - Ejects from Create React App (⚠️ irreversible)
+- `npm start` or `npm run dev` - Runs the development server
+- `npm run build` - Creates production build
+- `npm test` - Runs the test suite in watch mode
+- `npm run test:run` - Runs the test suite once
+- `npm run preview` - Previews the production build locally
 
 ## 🎨 Customization
 
@@ -116,7 +118,7 @@ This project is configured for easy deployment on Vercel:
 
 1. Connect your GitHub repository to Vercel
 2. Vercel will automatically deploy on every push to main
-3. Environment variables (if any) can be configured in Vercel dashboard
+3. Configure `VITE_API_KEY` in Vercel if the music preview uses the Screenshotlayer API. Vite exposes `VITE_` variables in browser code, so this value is public; use a server-side proxy if it must remain secret.
 
 ## 🤝 Contributing
 
