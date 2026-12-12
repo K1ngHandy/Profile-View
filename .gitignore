@@ -10,6 +10,7 @@
 
 # production
 /build
+/dist
 build.log
 
 # misc

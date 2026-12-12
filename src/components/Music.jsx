@@ -22,7 +22,7 @@ function Music({
 	const previewRef = useRef(null);
 
 	const getPreviewUrl = (url) => {
-		const apiKey = process.env.REACT_APP_API_KEY;
+		const apiKey = import.meta.env.VITE_API_KEY;
 		return `https://api.screenshotlayer.com/api/capture?access_key=${apiKey}&url=${encodeURIComponent(
 			url,
 		)}&viewport=1440x900&width=400`;

@@ -1,8 +1,8 @@
 import React from "react";
 import PropTypes from "prop-types";
-import GridItem from "./GridItem.js";
-import Music from "./Music.js";
-import Divider from "./Divider.js";
+import GridItem from "./GridItem.jsx";
+import Music from "./Music.jsx";
+import Divider from "./Divider.jsx";
 import openExternalUrl from "../utils/openExternalUrl.js";
 import "../styles/Main.css";
 
