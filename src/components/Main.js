@@ -32,6 +32,7 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 			<section>
 				<section id="education">
 					<h2>Education</h2>
+					<Divider />
 					<h3>Computer Science Major</h3>
 					<p>
 						Full Stack web and data science developer with a solid
@@ -50,6 +51,7 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 				</section>
 				<section id="schools">
 					<h2>Schools</h2>
+					<Divider />
 					<section>
 						<a
 							className="link-icon"
@@ -89,9 +91,9 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 						</a>
 					</section>
 				</section>
-				<Divider />
 				<section id="service">
 					<h2>Service</h2>
+					<Divider />
 					<section>
 						<a
 							className="link-icon"
@@ -112,9 +114,9 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 						</div>
 					</section>
 				</section>
-				<Divider />
 				<section id="music">
 					<h2>Music</h2>
+					<Divider id="bottom-divider" />
 					<Music
 						id={profile.id}
 						onMouseOver={onMouseOver}
@@ -131,6 +133,7 @@ function Main({ profile, linksData, active, onMouseOver, onMouseOut }) {
 			</section>
 			<aside id="social">
 				<h2>Social</h2>
+				<Divider />
 				{gridItems.map((item, idx) => (
 					<GridItem
 						key={idx}

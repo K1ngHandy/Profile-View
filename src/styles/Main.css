@@ -40,7 +40,7 @@ main {
         padding: 1.2em 1em;
         background-color: var(--surface-muted);
         border-radius: 24px;
-        box-shadow: var(--shadow-surface);
+        box-shadow: var(--shadow-box);
         gap: 0.65em;
         align-items: center;
         justify-content: space-evenly;
@@ -89,11 +89,35 @@ main {
     }
 }
 
+/* alternate h2 alignment */
+main>section>section:nth-of-type(odd)>h2 {
+    text-align: left;
+    padding-left: 6.6em;
+}
+
+main>section>section:nth-of-type(even)>h2 {
+    text-align: right;
+    padding-right: 6.6em;
+}
+
+@media (max-width: 1200px) {
+    main>section>section:nth-of-type(odd)>h2 {
+        text-align: left;
+        padding-left: 4.5em;
+    }
+
+    main>section>section:nth-of-type(even)>h2 {
+        text-align: right;
+        padding-right: 4.5em;
+    }
+}
+
 @media (max-width: 900px) {
     main {
         gap: 0.3em;
         padding: 12px 6vw;
     }
+
 }
 
 @media (max-width: 600px) {
@@ -104,6 +128,12 @@ main {
             flex-basis: auto;
             grid-template-columns: repeat(auto-fit, minmax(4.8em, 1fr));
             justify-items: center;
+            background-color: var(--inherit);
+            box-shadow: none;
+
+            & button {
+                background-color: var(--surface);
+            }
         }
 
         & section {
@@ -114,5 +144,19 @@ main {
                 }
             }
         }
+
+        main>section>section:nth-of-type(odd)>h2,
+        main>section>section:nth-of-type(even)>h2,
+        main>aside>h2 {
+            text-align: center;
+            padding-left: 0;
+            padding-right: 0;
+        }
+    }
+
+
+    main>aside>h2,
+    main>aside>.divider {
+        grid-column: 1 / -1;
     }
 }

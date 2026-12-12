@@ -12,6 +12,7 @@
     }
 
     & a.current {
+        font-weight: bolder;
         border: var(--border-accent);
         border-radius: 9px;
         text-decoration: none;

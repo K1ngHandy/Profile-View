@@ -8,7 +8,7 @@
     background-color: var(--surface-muted);
     border: var(--border-accent);
     border-radius: 21px;
-    box-shadow: var(--shadow-surface);
+    box-shadow: var(--shadow-box);
     position: relative;
     z-index: 10;
     cursor: pointer;
@@ -17,7 +17,7 @@
 .clock:hover {
     background-color: var(--gray-slate);
     color: var(--neutral-darker);
-    box-shadow: var(--shadow-control);
+    box-shadow: var(--shadow-box);
 }
 
 .clock::after {

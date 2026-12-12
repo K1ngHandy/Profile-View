@@ -5,5 +5,5 @@
     height: 2px;
     margin: 0.9em 0;
     width: 93%;
-    box-shadow: var(--shadow-surface);
+    box-shadow: var(--shadow-box);
 }

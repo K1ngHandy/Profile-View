@@ -19,23 +19,15 @@
   --overlay-primary: rgba(51, 0, 51, 0.1);
   --border-light: 1px solid var(--accent-muted);
   --border-dark: 1px solid var(--accent);
-  --shadow-surface-light: -1px 2px 2px rgba(51, 0, 51, 0.2);
-  --shadow-surface-dark: -1px 2px 3px rgba(51, 0, 51, 0.3);
-  --shadow-control-light: -1px 1px 2px rgba(0, 0, 0, 0.18);
-  --shadow-control-dark: -1px 1px 2px rgba(0, 0, 0, 0.28);
-  --shadow-accent-light: 0 0 5px var(--surface);
-  --shadow-accent-dark: 0 0 5px var(--accent);
   --border-accent: var(--border-light);
-  --shadow-surface: var(--shadow-surface-light);
-  --shadow-control: var(--shadow-control-light);
-  --shadow-accent: var(--shadow-accent-light);
+  --shadow-drop: 0 0 5px var(--surface);
+  --shadow-box: -1px 2px 2px var(--accent);
 }
 
 body.dark-mode {
   --border-accent: var(--border-dark);
-  --shadow-surface: var(--shadow-surface-dark);
-  --shadow-control: var(--shadow-control-dark);
-  --shadow-accent: var(--shadow-accent-dark);
+  --shadow-drop: 0 0 5px var(--accent-dark);
+  --shadow-box: -1px 2px 3px var(--accent-dark);
 }
 
 /* reset */
@@ -45,26 +37,6 @@ body.dark-mode {
   box-sizing: border-box;
 }
 
-img:hover,
-img:focus,
-button:hover,
-button:focus {
-  filter: drop-shadow(var(--shadow-accent));
-}
-
-h1:hover,
-h1:focus,
-a:hover,
-a:focus {
-  filter: drop-shadow(var(--shadow-accent-light));
-}
-
-button:hover img,
-button:focus img,
-a:hover img,
-a:focus img {
-  filter: none;
-}
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',

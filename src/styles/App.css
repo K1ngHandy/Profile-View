@@ -4,6 +4,13 @@ body {
   width: 100%;
 }
 
+.app {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
 h1,
 h2,
 h3 {
@@ -41,13 +48,43 @@ p {
 
 button {
   background-color: var(--surface);
+  border-radius: 24px;
+  cursor: pointer;
+  box-shadow: var(--shadow-box);
+
+  & button:hover,
+  button:focus {
+    background-color: var(--accent-muted);
+  }
 }
 
-.app {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-items: center;
+button:hover,
+button:focus,
+h1:hover,
+h1:focus,
+a:hover,
+a:focus {
+  filter: drop-shadow(var(--shadow-drop));
+}
+
+body.dark-mode {
+  & button {
+    background-color: var(--surface-muted);
+
+    & button:hover,
+    button:focus {
+      background-color: var(--surface);
+    }
+  }
+
+  button:hover,
+  button:focus,
+  h1:hover,
+  h1:focus,
+  a:hover,
+  a:focus {
+    filter: drop-shadow(var(--shadow-drop));
+  }
 }
 
 .error {
