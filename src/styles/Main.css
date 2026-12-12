@@ -39,12 +39,20 @@ main {
         display: grid;
         padding: 1.2em 1em;
         background-color: var(--surface-muted);
+        border: var(--aside-border);
         border-radius: 24px;
         box-shadow: var(--shadow-box);
         gap: 0.65em;
         align-items: center;
         justify-content: space-evenly;
         grid-column: 3;
+    }
+}
+
+body.dark-mode {
+    & aside {
+        background-color: var(--accent-muted);
+        box-shadow: var(--shadow-drop);
     }
 }
 
@@ -124,24 +132,24 @@ main>section>section:nth-of-type(even)>h2 {
     main {
         flex-direction: column;
 
-        & aside {
-            flex-basis: auto;
-            grid-template-columns: repeat(auto-fit, minmax(4.8em, 1fr));
-            justify-items: center;
-            background-color: var(--inherit);
-            box-shadow: none;
-
-            & button {
-                background-color: var(--surface);
-            }
-        }
-
         & section {
             & .military-vet-text {
 
                 & h3 {
                     text-indent: 0.3em;
                 }
+            }
+        }
+
+        & aside {
+            flex-basis: auto;
+            grid-template-columns: repeat(auto-fit, minmax(4.8em, 1fr));
+            justify-items: center;
+            background-color: var(--inherit);
+            border: none;
+
+            & button {
+                background-color: var(--surface);
             }
         }
 
@@ -153,7 +161,6 @@ main>section>section:nth-of-type(even)>h2 {
             padding-right: 0;
         }
     }
-
 
     main>aside>h2,
     main>aside>.divider {

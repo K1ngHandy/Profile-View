@@ -20,12 +20,14 @@
   --border-light: 1px solid var(--accent-muted);
   --border-dark: 1px solid var(--accent);
   --border-accent: var(--border-light);
+  --aside-border: 1px 1px 3px 3px sold var(--primary);
   --shadow-drop: 0 0 5px var(--surface);
   --shadow-box: -1px 2px 2px var(--accent);
 }
 
 body.dark-mode {
   --border-accent: var(--border-dark);
+  --aside-border: 1px 1px 3px 3px sold var(--accent);
   --shadow-drop: 0 0 5px var(--accent-dark);
   --shadow-box: -1px 2px 3px var(--accent-dark);
 }

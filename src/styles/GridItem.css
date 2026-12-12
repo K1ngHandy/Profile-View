@@ -7,7 +7,7 @@
     height: 4.8em;
     position: relative;
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
 
     & .icon-img {
         width: 39px;
@@ -20,6 +20,7 @@
         min-width: 81px;
         background-color: var(--primary-dark);
         color: var(--accent-muted);
+        font-size: 1.2em;
         font-weight: bold;
         text-align: center;
         border-radius: 12px;
@@ -32,7 +33,6 @@
         opacity: 0;
         transition: opacity 0.3s;
         white-space: nowrap;
-        font-size: 1.2em;
     }
 }
 
@@ -41,30 +41,6 @@
     visibility: visible;
     opacity: 1;
     filter: drop-shadow(var(--shadow-drop));
-}
-
-body.dark-mode {
-    & .icon {
-        background-color: var(--accent-muted);
-        box-shadow: var(--shadow-box);
-    }
-
-    & .icon:hover,
-    .icon:active {
-        background-color: var(--accent);
-        box-shadow: var(--shadow-box);
-    }
-}
-
-body.light-mode {
-    /* & .icon {
-        background-color: var(--surface);
-    } */
-
-    & .icon:hover,
-    .icon:active {
-        box-shadow: var(--shadow-box);
-    }
 }
 
 @media (max-width: 600px) {
