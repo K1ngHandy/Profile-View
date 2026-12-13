@@ -114,11 +114,9 @@ Tests include component rendering, user interactions, and API integration.
 
 ## 🌐 Deployment
 
-This project is configured for easy deployment on Vercel:
+GitHub Pages builds the Vite app and deploys it from the `main` branch. In the repository's **Settings → Pages**, set the build and deployment source to **GitHub Actions**. The build uses the `/Profile-View/` base path required for project pages.
 
-1. Connect your GitHub repository to Vercel
-2. Vercel will automatically deploy on every push to main
-3. Configure `VITE_API_KEY` in Vercel if the music preview uses the Screenshotlayer API. Vite exposes `VITE_` variables in browser code, so this value is public; use a server-side proxy if it must remain secret.
+Vercel can also be used for deployment. Configure `VITE_API_KEY` there if the music preview uses the Screenshotlayer API. Vite exposes `VITE_` variables in browser code, so this value is public; use a server-side proxy if it must remain secret.
 
 ## 🤝 Contributing
 
